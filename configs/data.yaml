@@ -1,0 +1,7 @@
+path: C:/Users/jonathan/Documents/YOLO11/branch_segmentation/input/dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+names: [grass, trunk, branch, twigs]
